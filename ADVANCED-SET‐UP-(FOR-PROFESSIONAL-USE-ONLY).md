@@ -8,21 +8,21 @@
 
 ## Table of Contents
 
-1. [Overview](#1-overview)  
-2. [System Architecture](#2-system-architecture)  
-3. [Hardware Integration](#3-hardware-integration)  
-4. [Sensor Wiring and Harness Fabrication](#4-sensor-wiring-and-harness-fabrication)  
-5. [Signal Conditioning & Calibration](#5-signal-conditioning--calibration)  
-6. [Embedded Software Setup](#6-embedded-software-setup)  
-7. [Real-Time Model Inference](#7-real-time-model-inference)  
-8. [Dyno Cell & Race Track Deployment](#8-dyno-cell--race-track-deployment)  
-9. [Telemetry & Logging](#9-telemetry--logging)  
-10. [ECU Piggybacking & CAN Bus Reverse Engineering](#10-ecu-piggybacking--can-bus-reverse-engineering)  
-11. [Machine Learning Pipeline & Model Adaptation](#11-machine-learning-pipeline--model-adaptation)  
-12. [R&D Hardware Integration (Turbos, Manifolds)](#12-rd-hardware-integration-turbos-manifolds)  
-13. [Safety, Compliance, and Grounding Strategy](#13-safety-compliance-and-grounding-strategy)  
-14. [Troubleshooting & Diagnostics](#14-troubleshooting--diagnostics)  
-15. [Appendices](#15-appendices)
+1. [Overview](##1-overview)  
+2. [System Architecture](##2-system-architecture)  
+3. [Hardware Integration](##3-hardware-integration)  
+4. [Sensor Wiring and Harness Fabrication](##4-sensor-wiring-and-harness-fabrication)  
+5. [Signal Conditioning & Calibration](##5-signal-conditioning--calibration)  
+6. [Embedded Software Setup](##6-embedded-software-setup)  
+7. [Real-Time Model Inference](##7-real-time-model-inference)  
+8. [Dyno Cell & Race Track Deployment](##8-dyno-cell--race-track-deployment)  
+9. [Telemetry & Logging](##9-telemetry--logging)  
+10. [ECU Piggybacking & CAN Bus Reverse Engineering](##10-ecu-piggybacking--can-bus-reverse-engineering)  
+11. [Machine Learning Pipeline & Model Adaptation](##11-machine-learning-pipeline--model-adaptation)  
+12. [R&D Hardware Integration (Turbos, Manifolds)](##12-rd-hardware-integration-turbos-manifolds)  
+13. [Safety, Compliance, and Grounding Strategy](##13-safety-compliance-and-grounding-strategy)  
+14. [Troubleshooting & Diagnostics](##14-troubleshooting--diagnostics)  
+15. [Appendices](##15-appendices)
 
 ---
 
